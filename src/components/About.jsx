@@ -19,10 +19,10 @@ const About = () => {
                                 Alongside my studies, I'm developing <span className="text-teal-400">AI products</span> part-time: an AI platform for public-funding workflows at <span className="text-white font-medium">ATTEC</span>, as its only developer, and an AI-assisted planning tool for municipal citizen participation in the research project <span className="text-white font-medium">FUSION</span> at the University of Siegen.
                             </p>
                             <p>
-                                I make the design decisions and write the specs, AI coding agents implement, and I review and test every change. I care about <span className="text-white underline decoration-teal-500/50 underline-offset-4">results that can be checked</span>: code makes the decisions where it can, and a language model has to quote its evidence, which code then checks.
+                                I build both with Python, FastAPI and TypeScript, using modern AI coding tools such as Claude Code. I care about <span className="text-white underline decoration-teal-500/50 underline-offset-4">results that can be checked</span>: code makes the decisions where it can, and a language model has to quote its evidence, which code then checks.
                             </p>
                             <p>
-                                Before my master's, I worked for over 1.5 years as a software engineer, building web applications with React, Next.js and Node.js. In my master's research project, I worked on screening for elevated depressive symptoms from speech and text; a paper from this project was published by IEEE (CoDIT 2026).
+                                Before my master's, I worked for over 1.5 years as a full-time software engineer, building web applications with React, Next.js and Node.js. In my master's research project, I worked on screening for elevated depressive symptoms from speech and text; a paper from this project was published by IEEE (CoDIT 2026).
                             </p>
                         </div>
 

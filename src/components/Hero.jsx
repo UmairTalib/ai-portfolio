@@ -88,7 +88,7 @@ const Hero = () => {
                                 ))}
                                 <div className="flex items-start gap-2">
                                     <span className="text-teal-400">❯</span>
-                                    <span className="text-slate-300">I write the specs, AI coding agents implement, I review and test</span>
+                                    <span className="text-slate-300">I build both with Python, FastAPI and TypeScript, using modern AI coding tools</span>
                                 </div>
                                 {/* Result from the published paper */}
                                 <div className="mt-6 p-4 bg-black/20 rounded border border-slate-700/50">

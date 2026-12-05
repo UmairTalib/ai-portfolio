@@ -9,7 +9,7 @@ const timeline = [
         title: 'Software Engineer, AI Product (part-time)',
         org: 'ATTEC UG (haftungsbeschränkt), Siegen',
         year: '06/2026 – present',
-        desc: "I'm the only developer of an AI platform that aims to automate public-funding workflows for German SMEs and the funding experts who advise them. Its first stage, finding the programmes that fit a company, already works. I write the specs, AI coding agents implement, and I review every change, backed by about 3,700 automated tests and CI.",
+        desc: "I'm the only developer of an AI platform that aims to automate public-funding workflows for German SMEs and the funding experts who advise them. Its first stage, finding the programmes that fit a company, already works. About 3,700 automated tests and CI back it.",
         active: true,
     },
     {
@@ -17,7 +17,7 @@ const timeline = [
         title: 'Student Research Assistant (WHB), Full-Stack Development (part-time)',
         org: 'University of Siegen, research project FUSION',
         year: '07/2026 – present',
-        desc: "I'm developing the FUSION toolbox, an AI-assisted planning tool for municipal citizen participation: it recommends participation formats and turns the choice into a roadmap with budget, tasks and calendar. It is built with AI coding agents in a spec, plan, build and review cycle, with about 9,000 automated tests and CI.",
+        desc: "I'm developing the FUSION toolbox, an AI-assisted planning tool for municipal citizen participation: it recommends participation formats and turns the choice into a roadmap with budget, tasks and calendar. About 9,000 automated tests and CI back it.",
         active: true,
     },
     {

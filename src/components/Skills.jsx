@@ -1,5 +1,5 @@
 import React from 'react';
-import { Brain, Server, PanelsTopLeft, FlaskConical, Cpu, Bot } from 'lucide-react';
+import { Brain, Server, PanelsTopLeft, FlaskConical, Cpu } from 'lucide-react';
 import TiltCard from './TiltCard';
 
 // Same skill groups as the CV (November 2026).
@@ -28,12 +28,6 @@ const skillGroups = [
         icon: <Cpu className="w-6 h-6" />,
         title: 'Compute',
         skills: ['SLURM', 'HPC cluster with A100 GPUs'],
-    },
-    {
-        icon: <Bot className="w-6 h-6" />,
-        title: 'AI coding agents',
-        skills: ['Claude Code', 'Antigravity'],
-        note: 'Controlled by tests, evaluation sets and decision records.',
     },
 ];
 
